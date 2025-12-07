@@ -1,0 +1,55 @@
+{
+  "MOCK_SHIPMENTS": [
+    {
+      "id": "BGH7891",
+      "owner": "Matthew Hand-6G76",
+      "totalPkgs": 4,
+      "totalCuFt": 4.5,
+      "totalFreight": 90.0,
+      "invTotal": 1290.0,
+      "status": "Submitted",
+      "type": "Ocean",
+      "details": [
+        {
+          "id": "8BG56FD",
+          "item": "Solar Parts",
+          "cuFt": 1.4,
+          "freight": 45.0
+        },
+        {
+          "id": "9CH78GJ",
+          "item": "Battery Pack",
+          "cuFt": 3.1,
+          "freight": 45.0
+        }
+      ]
+    },
+    {
+      "id": "HGVAS89",
+      "owner": "Ashley Parker-6G76",
+      "totalPkgs": 6,
+      "totalCuFt": 9.5,
+      "totalFreight": 90.0,
+      "invTotal": 1290.0,
+      "status": "Ready for submission",
+      "type": "Ocean",
+      "details": [
+        { "id": "7DH45KL", "item": "Black iPad", "cuFt": 1.4, "freight": 45.0 },
+        { "id": "2JK89MN", "item": "Phone Case", "cuFt": 0.5, "freight": 15.0 }
+      ]
+    },
+    {
+      "id": "JKL4567",
+      "owner": "John Doe-1A23",
+      "totalPkgs": 2,
+      "totalCuFt": 2.0,
+      "totalFreight": 50.0,
+      "invTotal": 500.0,
+      "status": "Processing",
+      "type": "Air",
+      "details": [
+        { "id": "1AB23CD", "item": "Documents", "cuFt": 2.0, "freight": 50.0 }
+      ]
+    }
+  ]
+}
